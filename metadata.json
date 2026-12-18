@@ -1,0 +1,6 @@
+{
+  "name": "الأطلس التشريحي العصبي ثلاثي الأبعاد",
+  "description": "نموذج تشريحي تفاعلي ثلاثي الأبعاد للدماغ البشري باللغة العربية العلمية لطلبة علم النفس العيادي، مع عرض مفكك للبنى العميقة ووصف سريري مفصل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
